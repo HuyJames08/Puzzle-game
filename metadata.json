@@ -1,0 +1,6 @@
+{
+  "name": "Tetris Pygame Python Guide & Studio",
+  "description": "Dự án Game Xếp Hình Tetris bằng Pygame - Hướng dẫn chi tiết, mã nguồn Python modular và Trình giả lập chơi trực tiếp trên Web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
